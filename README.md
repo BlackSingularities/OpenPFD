@@ -1,14 +1,27 @@
-# OpenPFD
+<!-- header:start -->
+<h1 align="center">OpenPFD</h1>
 
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/android.png" alt="OpenPFD – Android" width="460">
+  <a href="https://redzikowski.com/portfolio/openpfd"><img src="docs/readme/icon.png" alt="OpenPFD" width="128" height="128"></a>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/openpfd">redzikowski.com/portfolio/openpfd</a></p>
-<!-- posters:end -->
+<p align="center">
+  <strong>Primary Flight Display z Airbusa, Boeinga albo G1000 zasilany prawdziwymi danymi z czujników i GPS telefonu.</strong><br>
+  <em>An Airbus, Boeing or G1000 primary flight display driven by real data from the phone’s sensors and GPS.</em>
+</p>
 
-<img src="artwork/app-icon.png" alt="OpenPFD" width="128" />
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/openpfd"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenPFD?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Android 8+" src="https://img.shields.io/badge/Android-8%2B-34A853">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="PFD w stylu Airbusa z taśmami prędkości i wysokości" width="260">
+  <img src="docs/readme/screenshot-2.webp" alt="OpenPFD – Garmin G1000 (Android)" width="260">
+  <img src="docs/readme/screenshot-3.webp" alt="OpenPFD – Boeing 787 (Android)" width="260">
+</p>
+<!-- header:end -->
 
 Aplikacja na Androida wyświetlająca realistyczny **Primary Flight Display** (Airbus A320, Boeing 737, Garmin G1000 SVT) oraz analogowy panel **Cessny 172** na pełnym ekranie zasilany **prawdziwymi danymi** z czujników telefonu i GPS.
 
@@ -50,3 +63,13 @@ Aplikacja co 6 h (i przy starcie) sprawdza najnowszy release i proponuje instala
 **Projekt i wykonanie: [redzikowski.com](https://redzikowski.com)**
 
 <a href="https://buycoffee.to/adamredzikowski" target="_blank"><img src="https://buycoffee.to/static/img/share/share-button-dark--pl.png" style="width: 351px; height: 92px" width="351" height="92" alt="Postaw kawę dla adamredzikowski na buycoffee.to"></a>
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/android.png" alt="OpenPFD – Android" width="460">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/openpfd">redzikowski.com/portfolio/openpfd</a></p>
+<!-- posters:end -->
