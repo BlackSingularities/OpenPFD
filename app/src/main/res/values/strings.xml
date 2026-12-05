@@ -73,6 +73,7 @@
     <string name="help">Hold the phone upright, screen facing you. Long-press the screen to level. Tap the pressure window to toggle QNH/STD. Flags at the edge of the screen (NO GPS, GPS ALT, NO QNH, NO NET…) mean a data source is missing or stale. Not for air navigation.</string>
     <string name="credits">Idea and design: Adam Rędzikowski · redzikowski.com</string>
     <string name="buy_coffee">☕  Buy me a coffee</string>
+    <string name="support_paypal">Support via PayPal</string>
 
     <string name="update_available">Update available %s</string>
     <string name="install">Install</string>

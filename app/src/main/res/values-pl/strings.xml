@@ -61,6 +61,7 @@
     <string name="help">Telefon trzymaj pionowo, ekranem do siebie. Przytrzymaj ekran, by wypoziomować. Dotknij okna ciśnienia, by przełączyć QNH/STD. Flagi przy krawędzi ekranu (NO GPS, GPS ALT, NO QNH, NO NET…) oznaczają brak lub nieaktualne źródło danych. Nie do nawigacji lotniczej.</string>
     <string name="credits">Pomysł i wykonanie: Adam Rędzikowski · redzikowski.com</string>
     <string name="buy_coffee">☕  Postaw kawę</string>
+    <string name="support_paypal">Wesprzyj przez PayPal</string>
 
     <string name="update_available">Dostępna aktualizacja %s</string>
     <string name="install">Zainstaluj</string>

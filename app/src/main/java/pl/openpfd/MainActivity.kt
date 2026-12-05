@@ -348,6 +348,7 @@ class MainActivity : Activity() {
             setOnClickListener { pl.openpfd.feedback.FeedbackViews.show(this@MainActivity) }
         })
         content.addView(Ui.pill(this, getString(R.string.buy_coffee)) { openUrl("https://buycoffee.to/adamredzikowski") })
+        content.addView(Ui.pill(this, getString(R.string.support_paypal)) { openUrl("https://paypal.me/AdamRedzikowski") })
         showSheet(getString(R.string.settings_title), content)
     }
 
